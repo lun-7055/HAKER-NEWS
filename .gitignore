@@ -1,8 +1,28 @@
+
+
+# Python
 __pycache__/
 *.pyc
+
+# Virtual Env
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Databases
 *.db
 
-venv/
-.env/
+# Images
+*.png
 
+# VS Code
 .vscode/
+
+# Docker
+postgres_data/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
