@@ -1,7 +1,8 @@
 services:
   postgres:
     image: postgres:17
-
+    
+    container_name: hakernews-postgres
     environment:
       POSTGRES_DB: appdb
       POSTGRES_USER: admin
@@ -9,3 +10,20 @@ services:
 
     ports:
       - "5432:5432"
+
+  api:
+    build: .
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      DATABASE_URL: postgresql+psycopg2://admin:admin123@postgres:5432/appdb
+
+    depends_on:
+      - postgres
+      
+  n8n:
+    image: n8nio/n8n
+    ports:
+      - "5679:5678"
