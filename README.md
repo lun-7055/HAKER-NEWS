@@ -68,3 +68,16 @@ CREATE TABLE news (
     published_at TIMESTAMP,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+
+## 上 Git 存版本 
+git add .
+
+
+
+git commit -m "Add n8n RSS pipeline with PostgreSQL"  
+#   git commit -m "這次改版的名稱或增減的東西"
+
+
+
+https://github.com/lun-7055/HAKER-NEWS.git
