@@ -24,9 +24,4 @@ uvicorn app.main:app --reload
 
 
 
-git commit -m "Add n8n RSS pipeline with PostgreSQL"  
-#   git commit -m "這次改版的名稱或增減的東西"
 
-
-
-https://github.com/lun-7055/HAKER-NEWS.git
